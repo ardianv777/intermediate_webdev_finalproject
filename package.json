@@ -1,0 +1,25 @@
+{
+  "name": "intermediate_webdev_finalproject",
+  "version": "1.0.0",
+  "description": "Final Project for **IBM Intermediate Web and Front-End Development**: - **Part A:** Fixed HTML links (`favicon.svg`, `style.css`, `script.js`), typo (`principal`), and numeric conversion (`Number(...)`) to prevent `TypeError`s. - **Part B:** Added Jasmine unit tests (`spec/script.spec.js`) and fixed total payable amount logic (`principal + interestAmount`). - **Part C:** Configured Webpack (`webpack.config.js`) to bundle into `dist/main.js` and improved SEO (`<title>`, `<meta name=\"description\">`, `<h1>`).",
+  "main": "script.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/ibm-developer-skills-network/intermediate_webdev_finalproject.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/ibm-developer-skills-network/intermediate_webdev_finalproject/issues"
+  },
+  "homepage": "https://github.com/ibm-developer-skills-network/intermediate_webdev_finalproject#readme",
+  "devDependencies": {
+    "jasmine": "^7.1.0",
+    "webpack": "^5.114.1",
+    "webpack-cli": "^7.3.3"
+  }
+}
